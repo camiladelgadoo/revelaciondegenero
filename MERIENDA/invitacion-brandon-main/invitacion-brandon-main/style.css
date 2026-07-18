@@ -1,0 +1,720 @@
+
+/* ==========================================================
+   RESET
+========================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+
+
+:root{
+
+    --black:#FFF9FA;
+    --black2:#EAF5FF;
+
+    --gold:#D88FA8;      /* rosa bebé */
+    --gold2:#8FC5E8;     /* azul bebé */
+
+    --white:#5A4A50;
+    --gray:#9B8B91;
+
+}
+
+
+
+
+html{
+
+    scroll-behavior:smooth;
+
+}
+
+
+body{
+
+    font-family:'Fredoka',sans-serif;
+
+    background-image:url("fondo.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-attachment:fixed;
+
+    color:var(--white);
+    overflow-x:hidden;
+
+}
+
+
+/* ==========================================================
+   PANTALLA DE BIENVENIDA
+========================================================== */
+
+#welcome{
+
+    position:fixed;
+    inset:0;
+    background:linear-gradient(180deg,#FFF8F5,#FADCE8);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:9999;
+    transition:.8s;
+
+}
+
+
+.welcome-box{
+
+    width:90%;
+    max-width:550px;
+    text-align:center;
+    padding:50px 35px;
+    border:1px solid rgba(232,184,109,.35);
+    border-radius:25px;
+    background:rgba(255,255,255,.35);
+    backdrop-filter:blur(10px);
+
+}
+
+
+.small-title{
+
+    color:var(--gold);
+    letter-spacing:5px;
+    font-size:.9rem;
+
+}
+
+
+.welcome-box h1{
+
+ font-family:'Fredoka',sans-serif;
+    font-size:3rem;
+    margin-top:20px;
+
+}
+
+
+.welcome-box h2{
+
+    margin-top:15px;
+    color:var(--gold);
+    font-size:2rem;
+    font-weight:500;
+
+}
+
+
+.gold-line{
+
+    width:120px;
+    height:2px;
+    background:var(--gold2);
+    margin:30px auto;
+
+}
+
+
+.welcome-date{
+
+    line-height:2;
+    color:var(--gray);
+
+}
+
+
+#openInvitation{
+
+    margin-top:35px;
+    padding:16px 45px;
+    border:none;
+    border-radius:50px;
+    background:linear-gradient(135deg,var(--gold),var(--gold2));
+    color:white;
+    cursor:pointer;
+    font-weight:700;
+    transition:.35s;
+
+}
+
+
+#openInvitation:hover{
+
+    transform:translateY(-3px);
+    box-shadow:0 0 25px rgba(201,139,155,.5);
+
+}
+
+
+/* ==========================================================
+   CONTENIDO
+========================================================== */
+
+
+#mainContent{
+
+    width:min(92%,900px);
+    margin:auto;
+    padding:60px 0 100px;
+
+}
+
+
+section{
+
+    margin-top:90px;
+
+}
+
+
+/* ==========================================================
+   HERO
+========================================================== */
+
+
+.hero{
+
+    text-align:center;
+
+}
+
+
+.hero-tag{
+
+    color:var(--gold);
+    letter-spacing:4px;
+    font-size:.9rem;
+
+}
+
+
+.hero h1{
+
+    font-family:'Fredoka',sans-serif;
+    font-size:3.4rem;
+    margin-top:20px;
+
+}
+
+
+.hero-date{
+
+    margin-top:15px;
+    font-size:1.15rem;
+
+}
+
+
+.hero-hour{
+
+    margin-top:10px;
+    color:var(--gold);
+    font-size:1.3rem;
+
+}
+
+
+/* ==========================================================
+   CONTADOR
+========================================================== */
+
+
+.countdown-section{
+
+    text-align:center;
+
+}
+
+
+.countdown-section h2{
+
+    margin-bottom:35px;
+ font-family:'Fredoka',sans-serif;
+    font-size:2rem;
+
+}
+
+
+#countdown{
+
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:18px;
+
+}
+
+
+.time-box{
+
+    width:120px;
+    padding:25px 15px;
+    background:rgba(255,255,255,.45);
+    border:1px solid rgba(232,184,109,.35);
+    border-radius:18px;
+    transition:.35s;
+
+}
+
+
+.time-box:hover{
+
+    transform:translateY(-6px);
+
+}
+
+
+.time-box span{
+
+    display:block;
+    font-size:2.4rem;
+    color:var(--gold);
+    font-weight:700;
+
+}
+
+
+.time-box small{
+
+    color:var(--gray);
+
+}
+
+/* ==========================================================
+   TARJETAS
+========================================================== */
+
+
+.info-section{
+
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+
+}
+
+
+.info-card{
+
+    background:rgba(255,255,255,.45);
+    border:1px solid rgba(232,184,109,.35);
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+    transition:.35s;
+
+}
+
+
+.info-card:hover{
+
+    transform:translateY(-6px);
+
+}
+
+
+.icon{
+
+    font-size:2rem;
+    margin-bottom:15px;
+
+}
+
+
+.info-card h3{
+
+    color:var(--gold);
+    margin-bottom:12px;
+
+}
+
+
+
+/* ==========================================================
+   UBICACIÓN
+========================================================== */
+
+
+.location-section{
+
+    text-align:center;
+
+}
+
+
+.location-section h2{
+
+font-family:'Fredoka',sans-serif;
+    font-size:2rem;
+    margin-bottom:20px;
+
+}
+
+
+.section-text{
+
+    color:var(--gray);
+    margin-bottom:30px;
+    line-height:1.7;
+
+}
+
+
+
+/* ==========================================================
+   BOTONES
+========================================================== */
+
+
+.gold-button{
+
+    display:inline-block;
+    padding:16px 40px;
+    border:none;
+    border-radius:50px;
+
+    background:linear-gradient(135deg,#F3A6C8,#9DD7F5);
+
+    color:white;
+    text-decoration:none;
+    font-weight:700;
+
+    cursor:pointer;
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(157,215,245,.35);
+
+}
+
+
+.gold-button:hover{
+
+    transform:translateY(-3px);
+    box-shadow:0 0 30px rgba(201,139,155,.45);
+
+}
+
+
+
+/* ==========================================================
+   FORMULARIO
+========================================================== */
+
+
+.confirm-section{
+
+    text-align:center;
+
+}
+
+
+.confirm-section h2{
+
+font-family:'Fredoka',sans-serif;
+    margin-bottom:15px;
+
+}
+
+
+#confirmationForm{
+
+    max-width:600px;
+    margin:40px auto 0;
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+}
+
+
+#confirmationForm input[type=text],
+#confirmationForm textarea{
+
+    width:100%;
+    padding:18px;
+    border-radius:14px;
+    border:1px solid rgba(232,184,109,.35);
+    background:#FFF8F5;
+    color:var(--white);
+    font-size:1rem;
+    outline:none;
+    transition:.3s;
+
+}
+
+
+#confirmationForm input[type=text]:focus,
+#confirmationForm textarea:focus{
+
+    border-color:var(--gold);
+    box-shadow:0 0 12px rgba(201,139,155,.25);
+
+}
+
+
+#confirmationForm textarea{
+
+    resize:vertical;
+    min-height:140px;
+
+}
+
+
+.radio-container{
+
+    display:flex;
+    justify-content:center;
+    gap:35px;
+    flex-wrap:wrap;
+
+}
+
+
+.radio-container label{
+
+    cursor:pointer;
+    color:var(--gray);
+
+}
+
+
+.radio-container input{
+
+    margin-right:8px;
+
+}
+
+
+
+/* ==========================================================
+   MENSAJE DE CONFIRMACIÓN
+========================================================== */
+
+
+.response-message{
+
+    position:fixed;
+    inset:0;
+    background:rgba(92,69,75,.45);
+    display:none;
+    justify-content:center;
+    align-items:center;
+    padding:20px;
+    z-index:99999;
+
+}
+
+
+.response-card{
+
+    width:100%;
+    max-width:420px;
+    background:#FFF8F5;
+    border:1px solid rgba(232,184,109,.35);
+    border-radius:24px;
+    padding:45px 30px;
+    text-align:center;
+    animation:popup .35s ease;
+
+}
+
+
+.check{
+
+    width:90px;
+    height:90px;
+    margin:auto;
+    border-radius:50%;
+    background:linear-gradient(135deg,var(--gold),var(--gold2));
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:2.6rem;
+    font-weight:bold;
+    margin-bottom:25px;
+
+}
+
+
+.response-card h2{
+
+font-family:'Fredoka',sans-serif;
+    color:var(--gold);
+    margin-bottom:15px;
+
+}
+
+
+.response-card p{
+
+    color:var(--gray);
+    line-height:1.7;
+
+}
+
+
+
+/* ==========================================================
+   GRACIAS
+========================================================== */
+
+
+.thanks-section{
+
+    text-align:center;
+
+}
+
+
+.thanks-section h2{
+
+  font-family:'Fredoka',sans-serif;
+    color:var(--gold);
+    margin-bottom:20px;
+
+}
+
+
+.thanks-section p{
+
+    color:var(--gray);
+    line-height:1.8;
+
+}
+
+
+
+/* ==========================================================
+   FOOTER
+========================================================== */
+
+
+footer{
+
+    margin-top:90px;
+    text-align:center;
+    color:#9B858B;
+    font-size:.9rem;
+    padding-bottom:40px;
+
+}
+
+
+
+/* ==========================================================
+   ANIMACIONES
+========================================================== */
+
+
+@keyframes popup{
+
+    from{
+
+        opacity:0;
+        transform:scale(.8);
+
+    }
+
+    to{
+
+        opacity:1;
+        transform:scale(1);
+
+    }
+
+}
+
+
+.fade-up{
+
+    opacity:0;
+    transform:translateY(40px);
+    transition:.8s ease;
+
+}
+
+
+.fade-up.show{
+
+    opacity:1;
+    transform:translateY(0);
+
+}
+
+
+
+/* ==========================================================
+   RESPONSIVE
+========================================================== */
+
+
+@media(max-width:768px){
+
+
+    .welcome-box{
+
+        padding:40px 25px;
+
+    }
+
+
+    .welcome-box h1{
+
+        font-size:2.2rem;
+
+    }
+
+
+    .welcome-box h2{
+
+        font-size:1.5rem;
+
+    }
+
+
+    .hero h1{
+
+        font-size:2.3rem;
+
+    }
+
+
+    .hero-date,
+    .hero-hour{
+
+        font-size:1rem;
+
+    }
+
+
+    .time-box{
+
+        width:85px;
+        padding:18px 10px;
+
+    }
+
+
+    .time-box span{
+
+        font-size:1.8rem;
+
+    }
+
+
+    .radio-container{
+
+        flex-direction:column;
+        gap:15px;
+        align-items:flex-start;
+
+    }
+
+
+}
